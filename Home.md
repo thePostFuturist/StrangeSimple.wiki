@@ -1,0 +1,1 @@
+This is as simple of an example that I could make of StrangeIoC in Unity.
